@@ -1,0 +1,7 @@
+@charset "UTF-8";
+#imagen1{
+	filter: drop-shadow(10px 10px 0px green);
+}
+#imagen2{
+	filter: grayscale(100);
+}
